@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="grade" value="2" />
+    <int name="subject" value="0" />
+    <int name="required" value="3" />
+    <int name="unlockMin" value="5" />
+    <int name="delayMin" value="15" />
+    <string name="pin">1234</string>
+    <boolean name="autoboot" value="true" />
+    <boolean name="running" value="true" />
+</map>
